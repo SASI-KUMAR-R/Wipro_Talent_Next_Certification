@@ -1,0 +1,32 @@
+<html>
+  <head>
+    <title>Information Details</title>
+  </head>
+  <body>
+    <form action="differentCompServlet" method="POST">
+      <br />Name: <input type="text" name="name" /> <br />Address:
+      <textarea name="address" rows="5" cols="20"></textarea> <br />State:
+      <select name="state">
+        <option value="Andhra Pradesh">Andhra Pradesh</option>
+        <option value="Karnataka">Karnataka</option>
+        <option value="Uttar Pradesh">Uttar Pradesh</option>
+      </select>
+      <br /><br />Highest Qualification:<br />
+      Under Graduate<input type="radio" name="qualification" value="UG" /> 
+      Post Graduate<input type="radio" name="qualification" value="PG" />
+      <br /><br />
+      Skills:<br />
+      Java<input type="checkbox" name="skills" value="Java" /> Servlets<input
+        type="checkbox"
+        name="skills"
+        value="Servlets"
+      />
+      JSPs<input type="checkbox" name="skills" value="JSPs" /> EJB 3.0<input
+        type="checkbox"
+        name="skills"
+        value="EJB"
+      />
+      <br /><br /><input type="submit" value="submit" /><input type="reset" />
+    </form>
+  </body>
+</html>
